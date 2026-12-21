@@ -79,6 +79,25 @@ I build automation in Python for software that has no API: game clients, website
 | [csv-cleanup-demo](https://github.com/juzorei/csv-cleanup-demo) | CSV cleanup with deduplication, spreadsheet-safe cells and a change report. |
 | [sqlite-crud-demo](https://github.com/juzorei/sqlite-crud-demo) | Validated SQLite CRUD with parameterized queries and offline tests. |
 
+### Rust clean-room (AGPL-3.0)
+
+Independent clean-room Rust reimplementations of useful open-source tools, published under AGPL-3.0 with their own names, documentation, CI and tests.
+
+| Repository | What it does |
+| --- | --- |
+| [ForgeTrace](https://github.com/juzorei/ForgeTrace) | Self-hosted analytics for GitHub, Gitea and Forgejo: historical stars, traffic, releases, dashboard, JSON API and SVG badges. |
+| [PulseDock](https://github.com/juzorei/PulseDock) | Cookieless self-hosted web analytics in a single Rust binary with SQLite, tracker, dashboard and JSON API. |
+| [MetaHarbor](https://github.com/juzorei/MetaHarbor) | Private self-hosted metasearch: Wikipedia, DuckDuckGo, Mojeek, Hacker News and Stack Overflow with bangs and JSON API. |
+| [LetterLoom](https://github.com/juzorei/LetterLoom) | Local-first email core: IMAP sync, SMTP sending, SQLite FTS5 search and a read-only MCP server. |
+| [VaultNest](https://github.com/juzorei/VaultNest) | Self-hosted end-to-end encrypted secrets sync with Argon2id + XChaCha20-Poly1305 and optimistic versioning. |
+| [PeerScreen](https://github.com/juzorei/PeerScreen) | Browser-based remote screen viewer over WebSocket with optional input control. |
+| [Cairn](https://github.com/juzorei/Cairn) | Local SQLite + FTS5 memory engine for AI agents exposed through a CLI and MCP stdio. |
+| [RemoteDeck](https://github.com/juzorei/RemoteDeck) | Local connection manager for RDP, SSH, VNC, SFTP and Telnet with encrypted password storage. |
+| [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only screen/voice assistant MVP: capture, WAV recording, OpenAI-compatible annotation requests and SVG overlays. |
+| [LumenFetch](https://github.com/juzorei/LumenFetch) | Fetch pages and extract clean Markdown/text/JSON from the DOM without a full browser or JavaScript engine. |
+| [SubDesk](https://github.com/juzorei/SubDesk) | Windows child-session CLI for isolating apps and automation from the main desktop. |
+
+
 ---
 
 <p align="center">
