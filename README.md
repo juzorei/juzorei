@@ -88,13 +88,14 @@ Self-hosted Rust projects and tools, published under AGPL-3.0 with documentation
 | [ForgeTrace](https://github.com/juzorei/ForgeTrace) | Self-hosted analytics for GitHub, Gitea and Forgejo: historical stars, traffic, releases, dashboard, JSON API and SVG badges. |
 | [PulseDock](https://github.com/juzorei/PulseDock) | Cookieless self-hosted web analytics in a single Rust binary with SQLite, tracker, dashboard and JSON API. |
 | [MetaHarbor](https://github.com/juzorei/MetaHarbor) | Private self-hosted metasearch: Wikipedia, DuckDuckGo, Mojeek, Hacker News and Stack Overflow with bangs and JSON API. |
-| [LetterLoom](https://github.com/juzorei/LetterLoom) | Local-first email core: IMAP sync, SMTP sending, SQLite FTS5 search and a read-only MCP server. |
+| [LetterLoom](https://github.com/juzorei/LetterLoom) | Local-first email core: IMAP sync, SMTP with attachments, SQLite FTS5 search, JSON CLI and a read-only MCP server. |
 | [VaultNest](https://github.com/juzorei/VaultNest) | Self-hosted end-to-end encrypted secrets sync with Argon2id + XChaCha20-Poly1305 and optimistic versioning. |
 | [PeerScreen](https://github.com/juzorei/PeerScreen) | Browser-based remote screen viewer over WebSocket with optional input control. |
+| [SpokenDesk](https://github.com/juzorei/SpokenDesk) | Voice-driven desktop agent for Windows and Linux: screen-aware voice commands, vision model loop, mouse/keyboard control and optional speech-to-text. |
 | [Cairn](https://github.com/juzorei/Cairn) | Local SQLite + FTS5 memory engine for AI agents exposed through a CLI and MCP stdio. |
 | [RemoteDeck](https://github.com/juzorei/RemoteDeck) | Local connection manager for RDP, SSH, VNC, SFTP and Telnet with encrypted password storage. |
 | [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only screen/voice assistant MVP: capture, WAV recording, OpenAI-compatible annotation requests and SVG overlays. |
-| [LumenFetch](https://github.com/juzorei/LumenFetch) | Fetch pages and extract clean Markdown/text/JSON from the DOM without a full browser or JavaScript engine. |
+| [LumenFetch](https://github.com/juzorei/LumenFetch) | Fetch and crawl pages and extract clean Markdown/text/JSON with caching, retries and compression, no browser required. |
 | [SubDesk](https://github.com/juzorei/SubDesk) | Windows child-session CLI for isolating apps and automation from the main desktop. |
 
 ---

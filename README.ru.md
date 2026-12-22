@@ -88,13 +88,14 @@ Self-hosted проекты и инструменты на Rust под AGPL-3.0: 
 | [ForgeTrace](https://github.com/juzorei/ForgeTrace) | Self-hosted аналитика GitHub, Gitea и Forgejo: история звёзд, traffic, релизы, дашборд, JSON API и SVG-бейджи. |
 | [PulseDock](https://github.com/juzorei/PulseDock) | Cookieless-аналитика в одном Rust-бинарнике: SQLite, трекер, дашборд и JSON API. |
 | [MetaHarbor](https://github.com/juzorei/MetaHarbor) | Приватный self-hosted метапоиск: Wikipedia, DuckDuckGo, Mojeek, Hacker News и Stack Overflow с bangs и JSON API. |
-| [LetterLoom](https://github.com/juzorei/LetterLoom) | Локальное почтовое ядро: IMAP-синхронизация, SMTP, поиск SQLite FTS5 и read-only MCP-сервер. |
+| [LetterLoom](https://github.com/juzorei/LetterLoom) | Локальное почтовое ядро: IMAP-синхронизация, SMTP с вложениями, поиск SQLite FTS5, JSON CLI и read-only MCP-сервер. |
 | [VaultNest](https://github.com/juzorei/VaultNest) | Self-hosted E2E-шифрованная синхронизация секретов на Argon2id + XChaCha20-Poly1305 с версионированием. |
 | [PeerScreen](https://github.com/juzorei/PeerScreen) | Браузерный просмотр удалённого экрана по WebSocket с опциональным управлением вводом. |
+| [SpokenDesk](https://github.com/juzorei/SpokenDesk) | Голосовой desktop-агент для Windows и Linux: команды с экраном, цикл с vision-моделью, мышь/клавиатура и озвучка. |
 | [Cairn](https://github.com/juzorei/Cairn) | Локальный memory-engine на SQLite + FTS5 для AI-агентов: CLI и MCP stdio. |
 | [RemoteDeck](https://github.com/juzorei/RemoteDeck) | Локальный менеджер подключений RDP, SSH, VNC, SFTP и Telnet с шифрованным хранением паролей. |
 | [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only экранный/голосовой помощник: захват, WAV-запись, запросы к OpenAI-совместимому API и SVG-аннотации. |
-| [LumenFetch](https://github.com/juzorei/LumenFetch) | Загрузка страниц и извлечение чистого Markdown/text/JSON из DOM без браузера и JS-движка. |
+| [LumenFetch](https://github.com/juzorei/LumenFetch) | Загрузка и обход страниц с извлечением Markdown/text/JSON, кэшем, ретраями и сжатием — без браузера. |
 | [SubDesk](https://github.com/juzorei/SubDesk) | Windows CLI для изолированных child session: приложения и автоматизация не мешают основному столу. |
 
 ---
