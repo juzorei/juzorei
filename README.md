@@ -79,9 +79,9 @@ I build automation in Python for software that has no API: game clients, website
 | [csv-cleanup-demo](https://github.com/juzorei/csv-cleanup-demo) | CSV cleanup with deduplication, spreadsheet-safe cells and a change report. |
 | [sqlite-crud-demo](https://github.com/juzorei/sqlite-crud-demo) | Validated SQLite CRUD with parameterized queries and offline tests. |
 
-### Rust clean-room (AGPL-3.0)
+### Rust tools (AGPL-3.0)
 
-Independent clean-room Rust reimplementations of useful open-source tools, published under AGPL-3.0 with their own names, documentation, CI and tests.
+Self-hosted Rust projects and tools, published under AGPL-3.0 with documentation, CI and tests.
 
 | Repository | What it does |
 | --- | --- |
@@ -96,7 +96,6 @@ Independent clean-room Rust reimplementations of useful open-source tools, publi
 | [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only screen/voice assistant MVP: capture, WAV recording, OpenAI-compatible annotation requests and SVG overlays. |
 | [LumenFetch](https://github.com/juzorei/LumenFetch) | Fetch pages and extract clean Markdown/text/JSON from the DOM without a full browser or JavaScript engine. |
 | [SubDesk](https://github.com/juzorei/SubDesk) | Windows child-session CLI for isolating apps and automation from the main desktop. |
-
 
 ---
 

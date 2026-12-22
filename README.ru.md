@@ -79,9 +79,9 @@
 | [csv-cleanup-demo](https://github.com/juzorei/csv-cleanup-demo) | Чистка CSV с дедупликацией, безопасными для таблиц ячейками и отчётом изменений. |
 | [sqlite-crud-demo](https://github.com/juzorei/sqlite-crud-demo) | Валидируемый CRUD в SQLite с параметризованными запросами и офлайн-тестами. |
 
-### Rust clean-room (AGPL-3.0)
+### Rust-проекты (AGPL-3.0)
 
-Независимые clean-room реализации полезных open-source инструментов на Rust: собственные имена, документация, CI и тесты, лицензия AGPL-3.0.
+Self-hosted проекты и инструменты на Rust под AGPL-3.0: документация, CI и тесты.
 
 | Репозиторий | Что это |
 | --- | --- |
@@ -96,7 +96,6 @@
 | [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only экранный/голосовой помощник: захват, WAV-запись, запросы к OpenAI-совместимому API и SVG-аннотации. |
 | [LumenFetch](https://github.com/juzorei/LumenFetch) | Загрузка страниц и извлечение чистого Markdown/text/JSON из DOM без браузера и JS-движка. |
 | [SubDesk](https://github.com/juzorei/SubDesk) | Windows CLI для изолированных child session: приложения и автоматизация не мешают основному столу. |
-
 
 ---
 
