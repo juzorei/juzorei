@@ -92,6 +92,7 @@ Self-hosted проекты и инструменты на Rust под AGPL-3.0: 
 | [VaultNest](https://github.com/juzorei/VaultNest) | Self-hosted E2E-шифрованная синхронизация секретов на Argon2id + XChaCha20-Poly1305 с версионированием. |
 | [PeerScreen](https://github.com/juzorei/PeerScreen) | Браузерный просмотр удалённого экрана по WebSocket с опциональным управлением вводом. |
 | [SpokenDesk](https://github.com/juzorei/SpokenDesk) | Голосовой desktop-агент для Windows и Linux: команды с экраном, цикл с vision-моделью, мышь/клавиатура и озвучка. |
+| [AlwaysDesk](https://github.com/juzorei/AlwaysDesk) | Локальный always-on персональный AI-агент: журнал-память, фоновые задачи, проактивный ресёрч, субагенты, правила одобрений и веб-консоль. |
 | [Cairn](https://github.com/juzorei/Cairn) | Локальный memory-engine на SQLite + FTS5 для AI-агентов: CLI и MCP stdio. |
 | [RemoteDeck](https://github.com/juzorei/RemoteDeck) | Локальный менеджер подключений RDP, SSH, VNC, SFTP и Telnet с шифрованным хранением паролей. |
 | [VoiceLens](https://github.com/juzorei/VoiceLens) | Read-only экранный/голосовой помощник: захват, WAV-запись, запросы к OpenAI-совместимому API и SVG-аннотации. |
